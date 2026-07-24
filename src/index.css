@@ -1,0 +1,27 @@
+:root {
+  font-family: "Segoe UI", sans-serif;
+  color: #08060d;
+  background: #f8fbff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+  margin: 0;
+}
+
+body {
+  background: #f8fbff;
+  color: #08060d;
+}
+
+#root {
+  width: min(1100px, 100%);
+  margin: 0 auto;
+  padding: 0 16px;
+}
