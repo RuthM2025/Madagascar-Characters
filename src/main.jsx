@@ -1,3 +1,4 @@
+// Entry point: mounts <App /> into the #root element defined in index.html.
 import { StrictMode } from "react";
 import { createRoot } from "react-dom/client";
 import "./index.css";
